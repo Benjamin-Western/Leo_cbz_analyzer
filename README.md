@@ -35,7 +35,7 @@ Install dependencies with:
 
 Run the script:
 
-    python cbz_analyzer.py
+    Leo_CBZ_Analyzer.py
 
 Then:
 
